@@ -1,0 +1,41 @@
+a{
+    color:crimson
+}
+body{
+    background-color: burlywood;
+    background-image:url(wallpaper.avif);background-position:center;background-size:cover ;
+}
+ul{
+    color:deeppink
+}
+form{
+    color:saddlebrown
+}
+.b1{
+    color:black
+}
+.a1{
+    color:blueviolet
+}
+.a2{
+    color:crimson
+}
+.a3{
+    color:darkmagenta
+}
+h1{
+    text-align: center; background-color:aquamarine;
+}
+p{
+    font-family: 'Times New Roman', Times, serif;color: blueviolet;
+}
+form{
+    color: deeppink;
+}
+.project{
+    color:darksalmon;
+}
+.mad{
+    background-color:hotpink;
+    
+}
